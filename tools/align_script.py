@@ -124,7 +124,7 @@ def allocate(span_start, span_end, words, pauses):
         for word, w in seg:
             rows.append([word, t, t + unit * w])
             t += unit * w + GAP
-    anchored = 2 * len(splits)
+    anchored = len(splits)          # one pause = one boundary, so the ratio against internal boundaries is honest
     if rows:                                  # keep inside the span and monotonic
         rows[0][1] = max(span_start, rows[0][1])
         rows[-1][2] = min(span_end, rows[-1][2])
