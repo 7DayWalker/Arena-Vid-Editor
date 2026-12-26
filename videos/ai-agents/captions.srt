@@ -1,0 +1,767 @@
+1
+00:00:00,000 --> 00:00:02,923
+Everyone's got an opinion about which AI
+
+2
+00:00:02,923 --> 00:00:05,687
+coding agent is actually the best and for
+
+3
+00:00:05,687 --> 00:00:08,151
+the last year or so most of those arguments
+
+4
+00:00:08,151 --> 00:00:10,579
+ended with Claude Code Fair enough It earned
+
+5
+00:00:10,579 --> 00:00:12,538
+it But something shifted in the last few
+
+6
+00:00:12,538 --> 00:00:14,610
+months and it didn't get nearly the
+
+7
+00:00:14,610 --> 00:00:16,551
+attention it deserved Google's agent
+
+8
+00:00:16,551 --> 00:00:18,956
+platform Google Antigravity stopped being an
+
+9
+00:00:18,956 --> 00:00:21,926
+editor with an agent bolted onto it and
+
+10
+00:00:21,926 --> 00:00:25,376
+turned into something a bit stranger and a
+
+11
+00:00:25,376 --> 00:00:28,364
+lot more interesting an agent harness that
+
+12
+00:00:28,364 --> 00:00:30,913
+happens to come with an editor And once you
+
+13
+00:00:30,913 --> 00:00:32,877
+see that difference you start to see the new
+
+14
+00:00:32,877 --> 00:00:35,496
+advantage Let me back up Google Antigravity
+
+15
+00:00:35,496 --> 00:00:37,969
+showed up in November 2025 right alongside
+
+16
+00:00:37,969 --> 00:00:40,750
+Gemini 3 The pitch was simple agents that
+
+17
+00:00:40,750 --> 00:00:44,143
+plan act and verify their own work And there
+
+18
+00:00:44,143 --> 00:00:46,454
+was one idea in there that was genuinely
+
+19
+00:00:46,454 --> 00:00:49,143
+ahead of its time Instead of dumping raw
+
+20
+00:00:49,143 --> 00:00:50,766
+tool calls on you the agent produces
+
+21
+00:00:50,766 --> 00:00:54,090
+artifacts Task lists Implementation plans
+
+22
+00:00:54,090 --> 00:00:55,922
+Walkthroughs Screenshots Browser recordings
+
+23
+00:00:55,922 --> 00:00:58,194
+of it actually clicking through your app to
+
+24
+00:00:58,194 --> 00:00:59,830
+check that the button works That's the trust
+
+25
+00:00:59,830 --> 00:01:02,310
+problem solved with evidence instead of
+
+26
+00:01:02,310 --> 00:01:04,668
+vibes But back then Antigravity was still an
+
+27
+00:01:04,668 --> 00:01:07,554
+IDE at heart A very good one built by people
+
+28
+00:01:07,554 --> 00:01:10,213
+who really know editors the team Google
+
+29
+00:01:10,213 --> 00:01:12,312
+picked up in that enormous Windsurf deal but
+
+30
+00:01:12,312 --> 00:01:15,392
+still an editor You sat in it You watched it
+
+31
+00:01:15,392 --> 00:01:17,647
+The agent ran inside the window And think
+
+32
+00:01:17,647 --> 00:01:20,391
+about what those artifacts actually mean in
+
+33
+00:01:20,391 --> 00:01:22,932
+practice You come back from lunch and
+
+34
+00:01:22,932 --> 00:01:24,925
+instead of scrolling through 400 lines of
+
+35
+00:01:24,925 --> 00:01:27,788
+diff you watch a 40 second recording of the
+
+36
+00:01:27,788 --> 00:01:29,839
+agent using the feature it just built You
+
+37
+00:01:29,839 --> 00:01:32,441
+can leave a comment right on the frame where
+
+38
+00:01:32,441 --> 00:01:34,283
+it went wrong That is a completely different
+
+39
+00:01:34,283 --> 00:01:37,445
+kind of review Then in May at Google I/O
+
+40
+00:01:37,445 --> 00:01:39,808
+Google did something that took real nerve
+
+41
+00:01:39,808 --> 00:01:42,427
+They shipped Antigravity 2.0 and there is no
+
+42
+00:01:42,427 --> 00:01:44,641
+IDE in it No file tree No tabs It's a
+
+43
+00:01:44,641 --> 00:01:47,364
+desktop app whose entire job is to run and
+
+44
+00:01:47,364 --> 00:01:49,727
+supervise agents And that sounds like
+
+45
+00:01:49,727 --> 00:01:52,416
+marketing until you use it because all the
+
+46
+00:01:52,416 --> 00:01:54,810
+things you can't do inside an editor
+
+47
+00:01:54,810 --> 00:01:57,907
+suddenly become possible The main agent can
+
+48
+00:01:57,907 --> 00:02:00,234
+now spawn subagents on the fly Not a fixed
+
+49
+00:02:00,234 --> 00:02:03,166
+team you define up front it decides mid-task
+
+50
+00:02:03,166 --> 00:02:05,268
+that this piece needs a researcher and that
+
+51
+00:02:05,268 --> 00:02:08,043
+piece needs a tester and it spins them up in
+
+52
+00:02:08,043 --> 00:02:09,323
+parallel so the main conversation doesn't
+
+53
+00:02:09,323 --> 00:02:12,142
+get flooded with noise Tasks run
+
+54
+00:02:12,142 --> 00:02:15,273
+asynchronously so a long build or a test
+
+55
+00:02:15,273 --> 00:02:18,130
+suite doesn't freeze everything while you
+
+56
+00:02:18,130 --> 00:02:20,168
+wait You get scheduled tasks which means you
+
+57
+00:02:20,168 --> 00:02:23,123
+can say run this every morning at 9 and it
+
+58
+00:02:23,123 --> 00:02:25,262
+just happens Cron for agents There's a goal
+
+59
+00:02:25,262 --> 00:02:27,030
+command that tells the agent to keep going
+
+60
+00:02:27,030 --> 00:02:28,309
+until the thing is actually finished instead
+
+61
+00:02:28,309 --> 00:02:30,647
+of stopping to ask permission every four
+
+62
+00:02:30,647 --> 00:02:33,787
+seconds There's a grill me command that
+
+63
+00:02:33,787 --> 00:02:35,755
+flips it around and makes the agent
+
+64
+00:02:35,755 --> 00:02:38,645
+interrogate you before it writes a single
+
+65
+00:02:38,645 --> 00:02:41,458
+line of code which is honestly the most
+
+66
+00:02:41,458 --> 00:02:44,090
+useful feature nobody asked for And there
+
+67
+00:02:44,090 --> 00:02:46,601
+are hooks you can define in plain JSON so
+
+68
+00:02:46,601 --> 00:02:48,770
+you can intercept what the agent does at
+
+69
+00:02:48,770 --> 00:02:50,933
+exactly the moment you care about And here's
+
+70
+00:02:50,933 --> 00:02:53,117
+the part I think is the real advantage The
+
+71
+00:02:53,117 --> 00:02:55,173
+same harness is everywhere There's the
+
+72
+00:02:55,173 --> 00:02:56,627
+desktop app There's an Antigravity CLI for
+
+73
+00:02:56,627 --> 00:02:59,688
+people who live in a terminal which replaces
+
+74
+00:02:59,688 --> 00:03:03,194
+what used to be the Gemini CLI There's an
+
+75
+00:03:03,194 --> 00:03:05,433
+SDK so you can build your own agents on top
+
+76
+00:03:05,433 --> 00:03:08,133
+of it And the whole thing is now available
+
+77
+00:03:08,133 --> 00:03:10,770
+through the Gemini API so you can spin up an
+
+78
+00:03:10,770 --> 00:03:13,416
+agent that reasons uses tools and runs code
+
+79
+00:03:13,416 --> 00:03:15,820
+in an isolated Linux box with a single call
+
+80
+00:03:15,820 --> 00:03:17,798
+That's not an editor feature That's
+
+81
+00:03:17,798 --> 00:03:19,739
+infrastructure Google isn't selling the
+
+82
+00:03:19,739 --> 00:03:22,274
+dashboard anymore they're selling the engine
+
+83
+00:03:22,274 --> 00:03:24,245
+By August they'd added extensions for VS
+
+84
+00:03:24,245 --> 00:03:27,516
+Code Visual Studio JetBrains Zed and Xcode
+
+85
+00:03:27,516 --> 00:03:30,067
+too so you can run these agents without ever
+
+86
+00:03:30,067 --> 00:03:32,424
+opening Google's editor Which is the whole
+
+87
+00:03:32,424 --> 00:03:35,711
+strategy in one sentence the agent comes to
+
+88
+00:03:35,711 --> 00:03:36,549
+you Now compare that to Claude Code I want
+
+89
+00:03:36,549 --> 00:03:39,550
+to be careful here because Claude Code is
+
+90
+00:03:39,550 --> 00:03:42,251
+genuinely excellent and if you're a certain
+
+91
+00:03:42,251 --> 00:03:44,611
+kind of developer it's still the sharper
+
+92
+00:03:44,611 --> 00:03:47,086
+tool Claude Code is uncompromising about
+
+93
+00:03:47,086 --> 00:03:49,327
+living in your terminal Your shell your
+
+94
+00:03:49,327 --> 00:03:51,700
+files your git It composes with everything
+
+95
+00:03:51,700 --> 00:03:54,849
+because it's a process not a product Hooks
+
+96
+00:03:54,849 --> 00:03:57,631
+subagents MCP servers memory files the
+
+97
+00:03:57,631 --> 00:04:00,383
+ability to pipe it into a script at two in
+
+98
+00:04:00,383 --> 00:04:01,991
+the morning It doesn't try to be a home for
+
+99
+00:04:01,991 --> 00:04:04,382
+your work It follows you around Antigravity
+
+100
+00:04:04,382 --> 00:04:06,679
+by contrast wants to be the home A project
+
+101
+00:04:06,679 --> 00:04:08,613
+not a folder Conversations grouped by
+
+102
+00:04:08,613 --> 00:04:10,925
+project instead of by repository each with
+
+103
+00:04:10,925 --> 00:04:12,627
+their own permissions and guardrails That's
+
+104
+00:04:12,627 --> 00:04:15,033
+a real philosophical split Claude Code says
+
+105
+00:04:15,033 --> 00:04:16,671
+the agent should live where your work
+
+106
+00:04:16,671 --> 00:04:19,178
+already lives Antigravity says the agent is
+
+107
+00:04:19,178 --> 00:04:21,337
+the place where work happens and your editor
+
+108
+00:04:21,337 --> 00:04:23,400
+is just one of the windows it can look
+
+109
+00:04:23,400 --> 00:04:25,607
+through Which one wins depends on what
+
+110
+00:04:25,607 --> 00:04:27,496
+you're doing If you're deep in a codebase
+
+111
+00:04:27,496 --> 00:04:29,573
+refactoring debugging living in a terminal
+
+112
+00:04:29,573 --> 00:04:32,453
+then Claude Code feels like an extension of
+
+113
+00:04:32,453 --> 00:04:35,077
+your hands If you're running six things at
+
+114
+00:04:35,077 --> 00:04:37,837
+once a migration here a test suite there a
+
+115
+00:04:37,837 --> 00:04:40,004
+research spike a screenshot verification and
+
+116
+00:04:40,004 --> 00:04:43,347
+you want to supervise instead of type then
+
+117
+00:04:43,347 --> 00:04:44,407
+Antigravity's manager view is doing
+
+118
+00:04:44,407 --> 00:04:47,390
+something Claude Code was never built to do
+
+119
+00:04:47,390 --> 00:04:49,931
+It's the difference between a really good
+
+120
+00:04:49,931 --> 00:04:53,082
+pair of hands and a project manager who also
+
+121
+00:04:53,082 --> 00:04:54,852
+has hands And this is where Gemini and
+
+122
+00:04:54,852 --> 00:04:57,063
+Claude get genuinely interesting because
+
+123
+00:04:57,063 --> 00:04:59,636
+Google ships both At launch Antigravity let
+
+124
+00:04:59,636 --> 00:05:03,041
+you use Gemini 3 and also Anthropic's Claude
+
+125
+00:05:03,041 --> 00:05:05,305
+Sonnet 4.5 and even an open model from
+
+126
+00:05:05,305 --> 00:05:08,453
+OpenAI Which is a strange and delightful
+
+127
+00:05:08,453 --> 00:05:10,383
+thing a Google product where you can pick
+
+128
+00:05:10,383 --> 00:05:11,723
+Claude Google's bet seems to be that the
+
+129
+00:05:11,723 --> 00:05:14,083
+harness is the moat not the model behind it
+
+130
+00:05:14,083 --> 00:05:15,913
+And with Gemini 3.5 Flash being fast and
+
+131
+00:05:15,913 --> 00:05:17,432
+cheap and co-developed using Antigravity
+
+132
+00:05:17,432 --> 00:05:21,803
+itself they've got a decent argument Claude
+
+133
+00:05:21,803 --> 00:05:23,923
+is still the model a lot of people reach for
+
+134
+00:05:23,923 --> 00:05:26,526
+when the reasoning gets hard Gemini is the
+
+135
+00:05:26,526 --> 00:05:28,502
+one you reach for when there's a million
+
+136
+00:05:28,502 --> 00:05:31,002
+tokens of context and you need it done
+
+137
+00:05:31,002 --> 00:05:32,767
+before lunch Now the honest part because
+
+138
+00:05:32,767 --> 00:05:35,683
+every video about this stuff should have one
+
+139
+00:05:35,683 --> 00:05:36,981
+The quota is a black box Antigravity's
+
+140
+00:05:36,981 --> 00:05:40,083
+limits are tied to how much work the agent
+
+141
+00:05:40,083 --> 00:05:42,581
+does not how many prompts you send which is
+
+142
+00:05:42,581 --> 00:05:45,348
+a much more sensible design but it also
+
+143
+00:05:45,348 --> 00:05:47,662
+means you have no idea what a task costs
+
+144
+00:05:47,662 --> 00:05:50,074
+until it has run Limits refresh on a five
+
+145
+00:05:50,074 --> 00:05:52,390
+hour clock there are weekly caps on the paid
+
+146
+00:05:52,390 --> 00:05:54,521
+tiers and Google has warned that the most
+
+147
+00:05:54,521 --> 00:05:56,955
+aggressive orchestration command can burn a
+
+148
+00:05:56,955 --> 00:05:59,101
+whole week of quota in a couple of tasks The
+
+149
+00:05:59,101 --> 00:06:01,616
+paid plans run 20 100 and 200 dollars a
+
+150
+00:06:01,616 --> 00:06:03,629
+month And you cannot use your Antigravity
+
+151
+00:06:03,629 --> 00:06:07,152
+subscription with Claude Code so pick a lane
+
+152
+00:06:07,152 --> 00:06:09,131
+or budget for both The rollout has been
+
+153
+00:06:09,131 --> 00:06:11,620
+bumpy too Some people updated the IDE and
+
+154
+00:06:11,620 --> 00:06:14,354
+quietly ended up with a second app installed
+
+155
+00:06:14,354 --> 00:06:16,869
+And the old Gemini CLI is being replaced
+
+156
+00:06:16,869 --> 00:06:19,394
+rather than migrated which annoyed a lot of
+
+157
+00:06:19,394 --> 00:06:21,924
+people understandably So what is the actual
+
+158
+00:06:21,924 --> 00:06:24,112
+new advantage It isn't that Antigravity
+
+159
+00:06:24,112 --> 00:06:27,136
+writes better code than Claude Code Most of
+
+160
+00:06:27,136 --> 00:06:29,714
+the time with the same model and the same
+
+161
+00:06:29,714 --> 00:06:31,879
+prompt they're in the same neighbourhood The
+
+162
+00:06:31,879 --> 00:06:34,191
+advantage is the shape of the thing Agents
+
+163
+00:06:34,191 --> 00:06:36,503
+that run while you're not watching Artifacts
+
+164
+00:06:36,503 --> 00:06:39,215
+you can verify in 30 seconds instead of a
+
+165
+00:06:39,215 --> 00:06:41,264
+diff you have to read for 10 minutes The
+
+166
+00:06:41,264 --> 00:06:43,513
+same harness in a desktop app a terminal an
+
+167
+00:06:43,513 --> 00:06:47,468
+SDK and an API so what you learn in one
+
+168
+00:06:47,468 --> 00:06:49,678
+place transfers to the others And a free
+
+169
+00:06:49,678 --> 00:06:51,687
+tier that lets you find out whether you
+
+170
+00:06:51,687 --> 00:06:54,330
+actually like working this way before you
+
+171
+00:06:54,330 --> 00:06:56,568
+pay for it So if I were you here's what I'd
+
+172
+00:06:56,568 --> 00:06:58,862
+do on Monday Take one real task not a toy
+
+173
+00:06:58,862 --> 00:07:01,690
+Something with a boring verification step
+
+174
+00:07:01,690 --> 00:07:04,622
+like fixing a flaky test or wiring up a form
+
+175
+00:07:04,622 --> 00:07:07,216
+Point Google Antigravity at it let it plan
+
+176
+00:07:07,216 --> 00:07:10,151
+then go do something else for 20 minutes and
+
+177
+00:07:10,151 --> 00:07:11,785
+come back to read the artifact instead of
+
+178
+00:07:11,785 --> 00:07:13,542
+watching the tokens scroll Keep Claude Code
+
+179
+00:07:13,542 --> 00:07:16,466
+open in the terminal for the times you need
+
+180
+00:07:16,466 --> 00:07:18,140
+to think out loud in a shell And notice
+
+181
+00:07:18,140 --> 00:07:20,063
+which one you reached for second That answer
+
+182
+00:07:20,063 --> 00:07:22,460
+tells you more about your own workflow than
+
+183
+00:07:22,460 --> 00:07:24,823
+any benchmark ever will The editor wars are
+
+184
+00:07:24,823 --> 00:07:27,465
+basically over Nobody is winning on fonts
+
+185
+00:07:27,465 --> 00:07:29,705
+and file trees anymore The fight now is
+
+186
+00:07:29,705 --> 00:07:32,361
+about who supervises the agents how you
+
+187
+00:07:32,361 --> 00:07:34,871
+verify what they did and whether what you
+
+188
+00:07:34,871 --> 00:07:37,262
+learn in one surface still works in the next
+
+189
+00:07:37,262 --> 00:07:39,147
+one Google Antigravity just placed a serious
+
+190
+00:07:39,147 --> 00:07:40,936
+bet on the answer And for the first time in
+
+191
+00:07:40,936 --> 00:07:43,565
+a while Claude Code has something to
+
+192
+00:07:43,565 --> 00:07:45,640
+genuinely worry about

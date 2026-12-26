@@ -1,0 +1,203 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Bold,56,&H00F5F7F7,&H00683312,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,0,8,60,60,129,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.92,Cap,,0,0,0,,Everyone's got an opinion about which AI
+Dialogue: 0,0:00:02.92,0:00:05.69,Cap,,0,0,0,,coding agent is actually the best and for
+Dialogue: 0,0:00:05.69,0:00:08.15,Cap,,0,0,0,,the last year or so most of those arguments
+Dialogue: 0,0:00:08.15,0:00:10.58,Cap,,0,0,0,,ended with Claude Code Fair enough It earned
+Dialogue: 0,0:00:10.58,0:00:12.54,Cap,,0,0,0,,it But something shifted in the last few
+Dialogue: 0,0:00:12.54,0:00:14.61,Cap,,0,0,0,,months and it didn't get nearly the
+Dialogue: 0,0:00:14.61,0:00:16.55,Cap,,0,0,0,,attention it deserved Google's agent
+Dialogue: 0,0:00:16.55,0:00:18.96,Cap,,0,0,0,,platform Google Antigravity stopped being an
+Dialogue: 0,0:00:18.96,0:00:21.93,Cap,,0,0,0,,editor with an agent bolted onto it and
+Dialogue: 0,0:00:21.93,0:00:25.38,Cap,,0,0,0,,turned into something a bit stranger and a
+Dialogue: 0,0:00:25.38,0:00:28.36,Cap,,0,0,0,,lot more interesting an agent harness that
+Dialogue: 0,0:00:28.36,0:00:30.91,Cap,,0,0,0,,happens to come with an editor And once you
+Dialogue: 0,0:00:30.91,0:00:32.88,Cap,,0,0,0,,see that difference you start to see the new
+Dialogue: 0,0:00:32.88,0:00:35.50,Cap,,0,0,0,,advantage Let me back up Google Antigravity
+Dialogue: 0,0:00:35.50,0:00:37.97,Cap,,0,0,0,,showed up in November 2025 right alongside
+Dialogue: 0,0:00:37.97,0:00:40.75,Cap,,0,0,0,,Gemini 3 The pitch was simple agents that
+Dialogue: 0,0:00:40.75,0:00:44.14,Cap,,0,0,0,,plan act and verify their own work And there
+Dialogue: 0,0:00:44.14,0:00:46.45,Cap,,0,0,0,,was one idea in there that was genuinely
+Dialogue: 0,0:00:46.45,0:00:49.14,Cap,,0,0,0,,ahead of its time Instead of dumping raw
+Dialogue: 0,0:00:49.14,0:00:50.77,Cap,,0,0,0,,tool calls on you the agent produces
+Dialogue: 0,0:00:50.77,0:00:54.09,Cap,,0,0,0,,artifacts Task lists Implementation plans
+Dialogue: 0,0:00:54.09,0:00:55.92,Cap,,0,0,0,,Walkthroughs Screenshots Browser recordings
+Dialogue: 0,0:00:55.92,0:00:58.19,Cap,,0,0,0,,of it actually clicking through your app to
+Dialogue: 0,0:00:58.19,0:00:59.83,Cap,,0,0,0,,check that the button works That's the trust
+Dialogue: 0,0:00:59.83,0:01:02.31,Cap,,0,0,0,,problem solved with evidence instead of
+Dialogue: 0,0:01:02.31,0:01:04.67,Cap,,0,0,0,,vibes But back then Antigravity was still an
+Dialogue: 0,0:01:04.67,0:01:07.55,Cap,,0,0,0,,IDE at heart A very good one built by people
+Dialogue: 0,0:01:07.55,0:01:10.21,Cap,,0,0,0,,who really know editors the team Google
+Dialogue: 0,0:01:10.21,0:01:12.31,Cap,,0,0,0,,picked up in that enormous Windsurf deal but
+Dialogue: 0,0:01:12.31,0:01:15.39,Cap,,0,0,0,,still an editor You sat in it You watched it
+Dialogue: 0,0:01:15.39,0:01:17.65,Cap,,0,0,0,,The agent ran inside the window And think
+Dialogue: 0,0:01:17.65,0:01:20.39,Cap,,0,0,0,,about what those artifacts actually mean in
+Dialogue: 0,0:01:20.39,0:01:22.93,Cap,,0,0,0,,practice You come back from lunch and
+Dialogue: 0,0:01:22.93,0:01:24.92,Cap,,0,0,0,,instead of scrolling through 400 lines of
+Dialogue: 0,0:01:24.92,0:01:27.79,Cap,,0,0,0,,diff you watch a 40 second recording of the
+Dialogue: 0,0:01:27.79,0:01:29.84,Cap,,0,0,0,,agent using the feature it just built You
+Dialogue: 0,0:01:29.84,0:01:32.44,Cap,,0,0,0,,can leave a comment right on the frame where
+Dialogue: 0,0:01:32.44,0:01:34.28,Cap,,0,0,0,,it went wrong That is a completely different
+Dialogue: 0,0:01:34.28,0:01:37.45,Cap,,0,0,0,,kind of review Then in May at Google I/O
+Dialogue: 0,0:01:37.45,0:01:39.81,Cap,,0,0,0,,Google did something that took real nerve
+Dialogue: 0,0:01:39.81,0:01:42.43,Cap,,0,0,0,,They shipped Antigravity 2.0 and there is no
+Dialogue: 0,0:01:42.43,0:01:44.64,Cap,,0,0,0,,IDE in it No file tree No tabs It's a
+Dialogue: 0,0:01:44.64,0:01:47.36,Cap,,0,0,0,,desktop app whose entire job is to run and
+Dialogue: 0,0:01:47.36,0:01:49.73,Cap,,0,0,0,,supervise agents And that sounds like
+Dialogue: 0,0:01:49.73,0:01:52.42,Cap,,0,0,0,,marketing until you use it because all the
+Dialogue: 0,0:01:52.42,0:01:54.81,Cap,,0,0,0,,things you can't do inside an editor
+Dialogue: 0,0:01:54.81,0:01:57.91,Cap,,0,0,0,,suddenly become possible The main agent can
+Dialogue: 0,0:01:57.91,0:02:00.23,Cap,,0,0,0,,now spawn subagents on the fly Not a fixed
+Dialogue: 0,0:02:00.23,0:02:03.17,Cap,,0,0,0,,team you define up front it decides mid-task
+Dialogue: 0,0:02:03.17,0:02:05.27,Cap,,0,0,0,,that this piece needs a researcher and that
+Dialogue: 0,0:02:05.27,0:02:08.04,Cap,,0,0,0,,piece needs a tester and it spins them up in
+Dialogue: 0,0:02:08.04,0:02:09.32,Cap,,0,0,0,,parallel so the main conversation doesn't
+Dialogue: 0,0:02:09.32,0:02:12.14,Cap,,0,0,0,,get flooded with noise Tasks run
+Dialogue: 0,0:02:12.14,0:02:15.27,Cap,,0,0,0,,asynchronously so a long build or a test
+Dialogue: 0,0:02:15.27,0:02:18.13,Cap,,0,0,0,,suite doesn't freeze everything while you
+Dialogue: 0,0:02:18.13,0:02:20.17,Cap,,0,0,0,,wait You get scheduled tasks which means you
+Dialogue: 0,0:02:20.17,0:02:23.12,Cap,,0,0,0,,can say run this every morning at 9 and it
+Dialogue: 0,0:02:23.12,0:02:25.26,Cap,,0,0,0,,just happens Cron for agents There's a goal
+Dialogue: 0,0:02:25.26,0:02:27.03,Cap,,0,0,0,,command that tells the agent to keep going
+Dialogue: 0,0:02:27.03,0:02:28.31,Cap,,0,0,0,,until the thing is actually finished instead
+Dialogue: 0,0:02:28.31,0:02:30.65,Cap,,0,0,0,,of stopping to ask permission every four
+Dialogue: 0,0:02:30.65,0:02:33.79,Cap,,0,0,0,,seconds There's a grill me command that
+Dialogue: 0,0:02:33.79,0:02:35.75,Cap,,0,0,0,,flips it around and makes the agent
+Dialogue: 0,0:02:35.75,0:02:38.64,Cap,,0,0,0,,interrogate you before it writes a single
+Dialogue: 0,0:02:38.64,0:02:41.46,Cap,,0,0,0,,line of code which is honestly the most
+Dialogue: 0,0:02:41.46,0:02:44.09,Cap,,0,0,0,,useful feature nobody asked for And there
+Dialogue: 0,0:02:44.09,0:02:46.60,Cap,,0,0,0,,are hooks you can define in plain JSON so
+Dialogue: 0,0:02:46.60,0:02:48.77,Cap,,0,0,0,,you can intercept what the agent does at
+Dialogue: 0,0:02:48.77,0:02:50.93,Cap,,0,0,0,,exactly the moment you care about And here's
+Dialogue: 0,0:02:50.93,0:02:53.12,Cap,,0,0,0,,the part I think is the real advantage The
+Dialogue: 0,0:02:53.12,0:02:55.17,Cap,,0,0,0,,same harness is everywhere There's the
+Dialogue: 0,0:02:55.17,0:02:56.63,Cap,,0,0,0,,desktop app There's an Antigravity CLI for
+Dialogue: 0,0:02:56.63,0:02:59.69,Cap,,0,0,0,,people who live in a terminal which replaces
+Dialogue: 0,0:02:59.69,0:03:03.19,Cap,,0,0,0,,what used to be the Gemini CLI There's an
+Dialogue: 0,0:03:03.19,0:03:05.43,Cap,,0,0,0,,SDK so you can build your own agents on top
+Dialogue: 0,0:03:05.43,0:03:08.13,Cap,,0,0,0,,of it And the whole thing is now available
+Dialogue: 0,0:03:08.13,0:03:10.77,Cap,,0,0,0,,through the Gemini API so you can spin up an
+Dialogue: 0,0:03:10.77,0:03:13.42,Cap,,0,0,0,,agent that reasons uses tools and runs code
+Dialogue: 0,0:03:13.42,0:03:15.82,Cap,,0,0,0,,in an isolated Linux box with a single call
+Dialogue: 0,0:03:15.82,0:03:17.80,Cap,,0,0,0,,That's not an editor feature That's
+Dialogue: 0,0:03:17.80,0:03:19.74,Cap,,0,0,0,,infrastructure Google isn't selling the
+Dialogue: 0,0:03:19.74,0:03:22.27,Cap,,0,0,0,,dashboard anymore they're selling the engine
+Dialogue: 0,0:03:22.27,0:03:24.24,Cap,,0,0,0,,By August they'd added extensions for VS
+Dialogue: 0,0:03:24.24,0:03:27.52,Cap,,0,0,0,,Code Visual Studio JetBrains Zed and Xcode
+Dialogue: 0,0:03:27.52,0:03:30.07,Cap,,0,0,0,,too so you can run these agents without ever
+Dialogue: 0,0:03:30.07,0:03:32.42,Cap,,0,0,0,,opening Google's editor Which is the whole
+Dialogue: 0,0:03:32.42,0:03:35.71,Cap,,0,0,0,,strategy in one sentence the agent comes to
+Dialogue: 0,0:03:35.71,0:03:36.55,Cap,,0,0,0,,you Now compare that to Claude Code I want
+Dialogue: 0,0:03:36.55,0:03:39.55,Cap,,0,0,0,,to be careful here because Claude Code is
+Dialogue: 0,0:03:39.55,0:03:42.25,Cap,,0,0,0,,genuinely excellent and if you're a certain
+Dialogue: 0,0:03:42.25,0:03:44.61,Cap,,0,0,0,,kind of developer it's still the sharper
+Dialogue: 0,0:03:44.61,0:03:47.09,Cap,,0,0,0,,tool Claude Code is uncompromising about
+Dialogue: 0,0:03:47.09,0:03:49.33,Cap,,0,0,0,,living in your terminal Your shell your
+Dialogue: 0,0:03:49.33,0:03:51.70,Cap,,0,0,0,,files your git It composes with everything
+Dialogue: 0,0:03:51.70,0:03:54.85,Cap,,0,0,0,,because it's a process not a product Hooks
+Dialogue: 0,0:03:54.85,0:03:57.63,Cap,,0,0,0,,subagents MCP servers memory files the
+Dialogue: 0,0:03:57.63,0:04:00.38,Cap,,0,0,0,,ability to pipe it into a script at two in
+Dialogue: 0,0:04:00.38,0:04:01.99,Cap,,0,0,0,,the morning It doesn't try to be a home for
+Dialogue: 0,0:04:01.99,0:04:04.38,Cap,,0,0,0,,your work It follows you around Antigravity
+Dialogue: 0,0:04:04.38,0:04:06.68,Cap,,0,0,0,,by contrast wants to be the home A project
+Dialogue: 0,0:04:06.68,0:04:08.61,Cap,,0,0,0,,not a folder Conversations grouped by
+Dialogue: 0,0:04:08.61,0:04:10.92,Cap,,0,0,0,,project instead of by repository each with
+Dialogue: 0,0:04:10.92,0:04:12.63,Cap,,0,0,0,,their own permissions and guardrails That's
+Dialogue: 0,0:04:12.63,0:04:15.03,Cap,,0,0,0,,a real philosophical split Claude Code says
+Dialogue: 0,0:04:15.03,0:04:16.67,Cap,,0,0,0,,the agent should live where your work
+Dialogue: 0,0:04:16.67,0:04:19.18,Cap,,0,0,0,,already lives Antigravity says the agent is
+Dialogue: 0,0:04:19.18,0:04:21.34,Cap,,0,0,0,,the place where work happens and your editor
+Dialogue: 0,0:04:21.34,0:04:23.40,Cap,,0,0,0,,is just one of the windows it can look
+Dialogue: 0,0:04:23.40,0:04:25.61,Cap,,0,0,0,,through Which one wins depends on what
+Dialogue: 0,0:04:25.61,0:04:27.50,Cap,,0,0,0,,you're doing If you're deep in a codebase
+Dialogue: 0,0:04:27.50,0:04:29.57,Cap,,0,0,0,,refactoring debugging living in a terminal
+Dialogue: 0,0:04:29.57,0:04:32.45,Cap,,0,0,0,,then Claude Code feels like an extension of
+Dialogue: 0,0:04:32.45,0:04:35.08,Cap,,0,0,0,,your hands If you're running six things at
+Dialogue: 0,0:04:35.08,0:04:37.84,Cap,,0,0,0,,once a migration here a test suite there a
+Dialogue: 0,0:04:37.84,0:04:40.00,Cap,,0,0,0,,research spike a screenshot verification and
+Dialogue: 0,0:04:40.00,0:04:43.35,Cap,,0,0,0,,you want to supervise instead of type then
+Dialogue: 0,0:04:43.35,0:04:44.41,Cap,,0,0,0,,Antigravity's manager view is doing
+Dialogue: 0,0:04:44.41,0:04:47.39,Cap,,0,0,0,,something Claude Code was never built to do
+Dialogue: 0,0:04:47.39,0:04:49.93,Cap,,0,0,0,,It's the difference between a really good
+Dialogue: 0,0:04:49.93,0:04:53.08,Cap,,0,0,0,,pair of hands and a project manager who also
+Dialogue: 0,0:04:53.08,0:04:54.85,Cap,,0,0,0,,has hands And this is where Gemini and
+Dialogue: 0,0:04:54.85,0:04:57.06,Cap,,0,0,0,,Claude get genuinely interesting because
+Dialogue: 0,0:04:57.06,0:04:59.64,Cap,,0,0,0,,Google ships both At launch Antigravity let
+Dialogue: 0,0:04:59.64,0:05:03.04,Cap,,0,0,0,,you use Gemini 3 and also Anthropic's Claude
+Dialogue: 0,0:05:03.04,0:05:05.31,Cap,,0,0,0,,Sonnet 4.5 and even an open model from
+Dialogue: 0,0:05:05.31,0:05:08.45,Cap,,0,0,0,,OpenAI Which is a strange and delightful
+Dialogue: 0,0:05:08.45,0:05:10.38,Cap,,0,0,0,,thing a Google product where you can pick
+Dialogue: 0,0:05:10.38,0:05:11.72,Cap,,0,0,0,,Claude Google's bet seems to be that the
+Dialogue: 0,0:05:11.72,0:05:14.08,Cap,,0,0,0,,harness is the moat not the model behind it
+Dialogue: 0,0:05:14.08,0:05:15.91,Cap,,0,0,0,,And with Gemini 3.5 Flash being fast and
+Dialogue: 0,0:05:15.91,0:05:17.43,Cap,,0,0,0,,cheap and co-developed using Antigravity
+Dialogue: 0,0:05:17.43,0:05:21.80,Cap,,0,0,0,,itself they've got a decent argument Claude
+Dialogue: 0,0:05:21.80,0:05:23.92,Cap,,0,0,0,,is still the model a lot of people reach for
+Dialogue: 0,0:05:23.92,0:05:26.53,Cap,,0,0,0,,when the reasoning gets hard Gemini is the
+Dialogue: 0,0:05:26.53,0:05:28.50,Cap,,0,0,0,,one you reach for when there's a million
+Dialogue: 0,0:05:28.50,0:05:31.00,Cap,,0,0,0,,tokens of context and you need it done
+Dialogue: 0,0:05:31.00,0:05:32.77,Cap,,0,0,0,,before lunch Now the honest part because
+Dialogue: 0,0:05:32.77,0:05:35.68,Cap,,0,0,0,,every video about this stuff should have one
+Dialogue: 0,0:05:35.68,0:05:36.98,Cap,,0,0,0,,The quota is a black box Antigravity's
+Dialogue: 0,0:05:36.98,0:05:40.08,Cap,,0,0,0,,limits are tied to how much work the agent
+Dialogue: 0,0:05:40.08,0:05:42.58,Cap,,0,0,0,,does not how many prompts you send which is
+Dialogue: 0,0:05:42.58,0:05:45.35,Cap,,0,0,0,,a much more sensible design but it also
+Dialogue: 0,0:05:45.35,0:05:47.66,Cap,,0,0,0,,means you have no idea what a task costs
+Dialogue: 0,0:05:47.66,0:05:50.07,Cap,,0,0,0,,until it has run Limits refresh on a five
+Dialogue: 0,0:05:50.07,0:05:52.39,Cap,,0,0,0,,hour clock there are weekly caps on the paid
+Dialogue: 0,0:05:52.39,0:05:54.52,Cap,,0,0,0,,tiers and Google has warned that the most
+Dialogue: 0,0:05:54.52,0:05:56.95,Cap,,0,0,0,,aggressive orchestration command can burn a
+Dialogue: 0,0:05:56.95,0:05:59.10,Cap,,0,0,0,,whole week of quota in a couple of tasks The
+Dialogue: 0,0:05:59.10,0:06:01.62,Cap,,0,0,0,,paid plans run 20 100 and 200 dollars a
+Dialogue: 0,0:06:01.62,0:06:03.63,Cap,,0,0,0,,month And you cannot use your Antigravity
+Dialogue: 0,0:06:03.63,0:06:07.15,Cap,,0,0,0,,subscription with Claude Code so pick a lane
+Dialogue: 0,0:06:07.15,0:06:09.13,Cap,,0,0,0,,or budget for both The rollout has been
+Dialogue: 0,0:06:09.13,0:06:11.62,Cap,,0,0,0,,bumpy too Some people updated the IDE and
+Dialogue: 0,0:06:11.62,0:06:14.35,Cap,,0,0,0,,quietly ended up with a second app installed
+Dialogue: 0,0:06:14.35,0:06:16.87,Cap,,0,0,0,,And the old Gemini CLI is being replaced
+Dialogue: 0,0:06:16.87,0:06:19.39,Cap,,0,0,0,,rather than migrated which annoyed a lot of
+Dialogue: 0,0:06:19.39,0:06:21.92,Cap,,0,0,0,,people understandably So what is the actual
+Dialogue: 0,0:06:21.92,0:06:24.11,Cap,,0,0,0,,new advantage It isn't that Antigravity
+Dialogue: 0,0:06:24.11,0:06:27.14,Cap,,0,0,0,,writes better code than Claude Code Most of
+Dialogue: 0,0:06:27.14,0:06:29.71,Cap,,0,0,0,,the time with the same model and the same
+Dialogue: 0,0:06:29.71,0:06:31.88,Cap,,0,0,0,,prompt they're in the same neighbourhood The
+Dialogue: 0,0:06:31.88,0:06:34.19,Cap,,0,0,0,,advantage is the shape of the thing Agents
+Dialogue: 0,0:06:34.19,0:06:36.50,Cap,,0,0,0,,that run while you're not watching Artifacts
+Dialogue: 0,0:06:36.50,0:06:39.21,Cap,,0,0,0,,you can verify in 30 seconds instead of a
+Dialogue: 0,0:06:39.21,0:06:41.26,Cap,,0,0,0,,diff you have to read for 10 minutes The
+Dialogue: 0,0:06:41.26,0:06:43.51,Cap,,0,0,0,,same harness in a desktop app a terminal an
+Dialogue: 0,0:06:43.51,0:06:47.47,Cap,,0,0,0,,SDK and an API so what you learn in one
+Dialogue: 0,0:06:47.47,0:06:49.68,Cap,,0,0,0,,place transfers to the others And a free
+Dialogue: 0,0:06:49.68,0:06:51.69,Cap,,0,0,0,,tier that lets you find out whether you
+Dialogue: 0,0:06:51.69,0:06:54.33,Cap,,0,0,0,,actually like working this way before you
+Dialogue: 0,0:06:54.33,0:06:56.57,Cap,,0,0,0,,pay for it So if I were you here's what I'd
+Dialogue: 0,0:06:56.57,0:06:58.86,Cap,,0,0,0,,do on Monday Take one real task not a toy
+Dialogue: 0,0:06:58.86,0:07:01.69,Cap,,0,0,0,,Something with a boring verification step
+Dialogue: 0,0:07:01.69,0:07:04.62,Cap,,0,0,0,,like fixing a flaky test or wiring up a form
+Dialogue: 0,0:07:04.62,0:07:07.22,Cap,,0,0,0,,Point Google Antigravity at it let it plan
+Dialogue: 0,0:07:07.22,0:07:10.15,Cap,,0,0,0,,then go do something else for 20 minutes and
+Dialogue: 0,0:07:10.15,0:07:11.78,Cap,,0,0,0,,come back to read the artifact instead of
+Dialogue: 0,0:07:11.78,0:07:13.54,Cap,,0,0,0,,watching the tokens scroll Keep Claude Code
+Dialogue: 0,0:07:13.54,0:07:16.47,Cap,,0,0,0,,open in the terminal for the times you need
+Dialogue: 0,0:07:16.47,0:07:18.14,Cap,,0,0,0,,to think out loud in a shell And notice
+Dialogue: 0,0:07:18.14,0:07:20.06,Cap,,0,0,0,,which one you reached for second That answer
+Dialogue: 0,0:07:20.06,0:07:22.46,Cap,,0,0,0,,tells you more about your own workflow than
+Dialogue: 0,0:07:22.46,0:07:24.82,Cap,,0,0,0,,any benchmark ever will The editor wars are
+Dialogue: 0,0:07:24.82,0:07:27.46,Cap,,0,0,0,,basically over Nobody is winning on fonts
+Dialogue: 0,0:07:27.46,0:07:29.70,Cap,,0,0,0,,and file trees anymore The fight now is
+Dialogue: 0,0:07:29.70,0:07:32.36,Cap,,0,0,0,,about who supervises the agents how you
+Dialogue: 0,0:07:32.36,0:07:34.87,Cap,,0,0,0,,verify what they did and whether what you
+Dialogue: 0,0:07:34.87,0:07:37.26,Cap,,0,0,0,,learn in one surface still works in the next
+Dialogue: 0,0:07:37.26,0:07:39.15,Cap,,0,0,0,,one Google Antigravity just placed a serious
+Dialogue: 0,0:07:39.15,0:07:40.94,Cap,,0,0,0,,bet on the answer And for the first time in
+Dialogue: 0,0:07:40.94,0:07:43.56,Cap,,0,0,0,,a while Claude Code has something to
+Dialogue: 0,0:07:43.56,0:07:45.64,Cap,,0,0,0,,genuinely worry about
