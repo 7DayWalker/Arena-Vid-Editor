@@ -1,0 +1,19 @@
+# secrets
+.env
+tools/.env
+# your downloads and media stay local
+research/*
+!research/.gitkeep
+*.mp4
+*.mp3
+*.wav
+__pycache__/
+sfx/*
+!sfx/README.md
+videos/
+.venv/
+node_modules/
+# the HyperFrames skills ship their own sample sounds and frames: keep those tracked
+!.agents/skills/**/*.mp3
+!.agents/skills/**/*.wav
+!.agents/skills/**/*.mp4
