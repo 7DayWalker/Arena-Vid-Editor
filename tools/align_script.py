@@ -142,7 +142,7 @@ def align(audio, script, chunks=None):
     # a pause in the middle of a silence is the most honest boundary we have
     cands = sorted({round((s + e) / 2, 3) for s, e in rung if s > 0.02 and e < dur - 0.02})
     wcands = sorted({round((s + e) / 2, 3) for s, e in fine if s > 0.02 and e < dur - 0.02})
-    anchored, internal = 0, 0
+    anchored, internal, dropped = 0, 0, 0
     sents = split_sentences(script)
     segs, snapped, drift = [], 0, []
     # the span each sentence has to live in: exact for a TTS chunk, estimated when we have none
@@ -176,12 +176,19 @@ def align(audio, script, chunks=None):
                 snapped += hit
                 bounds.append(b)
         bounds.append(end)
+        # keep the sentence bounds strictly increasing: two snaps landing on the same pause used to
+        # collapse a sentence and drop its words from the transcript without telling anyone
+        for k in range(1, len(bounds) - 1):
+            floor = bounds[k - 1] + 0.05
+            if bounds[k] < floor:
+                bounds[k] = min(floor, end - 0.05 * (len(bounds) - 1 - k))
         for i, s in enumerate(group):
             words = tokens(s)
             if not words:
                 continue
             a, b = bounds[i], bounds[i + 1]
             if b <= a:
+                dropped += 1
                 continue
             rows, anch = allocate(a, b, words, [(ss, se) for ss, se in fine if a < ss and se < b])
             anchored += anch
@@ -195,7 +202,7 @@ def align(audio, script, chunks=None):
     cover = sum(b - a for a, b in isl) / dur if dur else 0
     report = {"audio_seconds": round(dur, 2), "sentences": len(segs), "words": sum(len(s["words"]) for s in segs),
               "speech_islands": len(isl), "speech_coverage": round(cover, 3),
-              "sentence_seams_snapped": snapped, "word_boundaries_anchored": "%d/%d" % (anchored, internal), "mean_boundary_shift_ms": round(1000 * sum(drift) / len(drift), 1) if drift else 0.0,
+              "dropped_sentences": dropped, "sentence_seams_snapped": snapped, "word_boundaries_anchored": "%d/%d" % (anchored, internal), "mean_boundary_shift_ms": round(1000 * sum(drift) / len(drift), 1) if drift else 0.0,
               "first_word_at": segs[0]["start"] if segs else None, "last_word_ends_at": segs[-1]["end"] if segs else None,
               "unused_tail_seconds": round(dur - segs[-1]["end"], 2) if segs else None}
     return segs, report
@@ -252,6 +259,7 @@ def main(argv):
     segs, rep = align(audio, open(script_path, encoding="utf8").read(), chunks)
     json.dump(segs, open(out, "w", encoding="utf8"), indent=1)
     print("%d segments, %d words, %.1fs audio -> %s" % (len(segs), rep["words"], rep["audio_seconds"], out))
+    print("  sentences dropped: %d (must be 0)" % rep["dropped_sentences"])
     print("  speech coverage %.0f%%, sentence seams snapped %d, word boundaries anchored to a real pause %s, unused tail %.2fs"
           % (rep["speech_coverage"] * 100, rep["sentence_seams_snapped"], rep["word_boundaries_anchored"], rep["unused_tail_seconds"] or 0))
     if rep["unused_tail_seconds"] and rep["unused_tail_seconds"] > 5:
