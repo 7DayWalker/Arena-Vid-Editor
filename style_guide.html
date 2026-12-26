@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your edit style — one page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0A0D0E; --ink:#F7F7F5; --accent:#123368;
+    --shade1:#2E2E30; --shade2:#101929; --shade3:#4F4F4F;
+    --shade4:#CFD2CF; --shade5:#91918E; --shade6:#AEB0AD;
+    --line:rgba(247,247,245,.14); --dim:rgba(247,247,245,.62);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Inter","Helvetica Neue",Arial,sans-serif;
+    font-weight:400; -webkit-font-smoothing:antialiased;
+    padding:34px 38px 30px; max-width:1060px; margin:0 auto;
+  }
+  h1,h2,h3{margin:0; font-weight:900; letter-spacing:-.02em; line-height:1.02}
+  .kicker{font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--dim)}
+  header{display:flex; justify-content:space-between; align-items:flex-end; gap:24px;
+    border-bottom:1px solid var(--line); padding-bottom:16px; margin-bottom:22px}
+  header h1{font-size:40px}
+  header .meta{text-align:right; font-size:11.5px; line-height:1.65; color:var(--dim)}
+  header .meta b{color:var(--ink); font-weight:700}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:26px 30px}
+  .full{grid-column:1 / -1}
+  section h2{font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--dim); margin-bottom:11px; padding-bottom:6px; border-bottom:1px solid var(--line)}
+  /* palette */
+  .swatches{display:grid; grid-template-columns:1.35fr 1.35fr 1fr; gap:10px}
+  .sw{border-radius:9px; padding:12px 13px 11px; min-height:96px; display:flex; flex-direction:column;
+    justify-content:flex-end; border:1px solid var(--line)}
+  .sw .hex{font-family:"JetBrains Mono",monospace; font-size:13.5px; font-weight:500; letter-spacing:.02em}
+  .sw .role{font-size:10.5px; opacity:.78; margin-top:2px; font-weight:700}
+  .chips{display:flex; gap:7px; margin-top:10px}
+  .chip{flex:1; height:26px; border-radius:5px; border:1px solid var(--line)}
+  .chiplabel{display:flex; gap:7px; margin-top:6px}
+  .chiplabel span{flex:1; font-family:"JetBrains Mono",monospace; font-size:8.5px; color:var(--dim); text-align:center}
+  /* type */
+  .type-row{display:flex; align-items:baseline; gap:14px; padding:1px 0}
+  .type-row .spec{font-family:"JetBrains Mono",monospace; font-size:9.5px; color:var(--dim); min-width:76px}
+  .t-title{font-weight:900; font-size:30px; letter-spacing:-.025em}
+  .t-body{font-weight:700; font-size:15px}
+  .t-mono{font-family:"JetBrains Mono",monospace; font-size:13px; color:var(--shade4)}
+  /* text style sample */
+  .sample{background:var(--shade2); border:1px solid var(--line); border-radius:10px;
+    padding:20px 18px; display:flex; flex-direction:column; gap:9px; align-items:flex-start}
+  .sample .headline{font-weight:900; font-size:27px; letter-spacing:-.02em;
+    text-shadow:0 3px 14px rgba(0,0,0,.55)}
+  .pill{position:relative; display:inline-block; padding:0 9px; margin:0 2px;
+    background:var(--accent); transform:rotate(-1.6deg); border-radius:5px}
+  .italic-accent{font-style:italic; color:var(--shade6); font-weight:900}
+  .caption-note{font-size:10.5px; color:var(--dim); line-height:1.55}
+  /* caption frame */
+  .frame{position:relative; aspect-ratio:16/9; background:linear-gradient(150deg,#11161d,#05080a 65%);
+    border:1px solid var(--line); border-radius:10px; overflow:hidden}
+  .frame .cap{position:absolute; top:9.5%; left:50%; transform:translateX(-50%);
+    font-weight:900; font-size:15.5px; letter-spacing:-.01em; white-space:nowrap;
+    text-shadow:0 2px 10px rgba(0,0,0,.6)}
+  .frame .cap em{font-style:normal; background:var(--accent); padding:1px 6px; border-radius:4px}
+  .frame .bar{position:absolute; left:6%; right:6%; bottom:8%; height:3px; border-radius:2px; background:rgba(247,247,245,.2)}
+  .frame .bar i{display:block; width:38%; height:100%; border-radius:2px; background:var(--shade6)}
+  .frame .tag{position:absolute; left:6%; top:9.5%; font-family:"JetBrains Mono",monospace;
+    font-size:8.5px; color:var(--dim); letter-spacing:.06em}
+  /* pace timeline */
+  .numbers{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:14px}
+  .num{border:1px solid var(--line); border-radius:9px; padding:11px 12px}
+  .num b{display:block; font-size:22px; font-weight:900; letter-spacing:-.02em; line-height:1}
+  .num span{display:block; font-size:9.5px; color:var(--dim); margin-top:5px; line-height:1.4}
+  .strip{position:relative; height:34px; border-radius:7px; overflow:hidden; display:flex}
+  .strip .seg{height:100%; border-right:2px solid var(--bg)}
+  .ticks{display:flex; justify-content:space-between; font-family:"JetBrains Mono",monospace;
+    font-size:8.5px; color:var(--dim); margin-top:5px}
+  /* motion */
+  .motion{display:flex; flex-direction:column; gap:9px; font-size:12px; line-height:1.5}
+  .motion div{display:flex; gap:10px; align-items:baseline}
+  .motion .v{font-weight:900; font-size:13px; min-width:52px; font-family:"JetBrains Mono",monospace}
+  .zoomviz{display:flex; gap:5px; align-items:flex-end; height:22px; margin-top:2px}
+  .zoomviz i{width:11px; height:22px; background:rgba(247,247,245,.13); border-radius:2px; display:block}
+  .zoomviz i.on{background:var(--accent); box-shadow:inset 0 0 0 1px rgba(247,247,245,.25)}
+  /* sound */
+  .sound{display:flex; flex-direction:column; gap:8px; font-size:12px; line-height:1.5}
+  .sound b{font-weight:700}
+  .wave{display:flex; align-items:flex-end; gap:2px; height:26px; margin:2px 0 4px}
+  .wave i{flex:1; background:var(--shade5); opacity:.55; border-radius:1px}
+  /* rules footer */
+  .rules{display:flex; gap:26px; font-size:11px; color:var(--dim); line-height:1.55}
+  .rules div{flex:1}
+  .rules b{color:var(--ink); font-weight:700}
+  footer{margin-top:20px; padding-top:12px; border-top:1px solid var(--line);
+    display:flex; justify-content:space-between; gap:20px; font-size:10.5px; color:var(--dim); line-height:1.6}
+  footer code{font-family:"JetBrains Mono",monospace; color:var(--ink)}
+  @media print{
+    @page{size:A4 portrait; margin:10mm}
+    body{padding:0; max-width:none; background:#0A0D0E; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="kicker">Copy-style · design system</div>
+    <h1>Your edit style</h1>
+  </div>
+  <div class="meta">
+    Measured <b>26 Dec 2026</b> from 3 reference videos<br>
+    2KM5frkfbTM · 2DL-O1x4vAM · LlTpxw7G4Bo<br>
+    <b>Style only</b> — no footage, logos, faces or music
+  </div>
+</header>
+
+<div class="grid">
+
+  <section class="full">
+    <h2>Colour</h2>
+    <div class="swatches">
+      <div class="sw" style="background:#0A0D0E"><div class="hex">#0A0D0E</div><div class="role">Background · 27% of screen</div></div>
+      <div class="sw" style="background:#F7F7F5;color:#0A0D0E"><div class="hex">#F7F7F5</div><div class="role">Text · 18.2:1 on bg</div></div>
+      <div class="sw" style="background:#123368"><div class="hex">#123368</div><div class="role">Accent · panels</div></div>
+    </div>
+    <div class="chips">
+      <div class="chip" style="background:#2E2E30"></div>
+      <div class="chip" style="background:#101929"></div>
+      <div class="chip" style="background:#4F4F4F"></div>
+      <div class="chip" style="background:#CFD2CF"></div>
+      <div class="chip" style="background:#91918E"></div>
+      <div class="chip" style="background:#AEB0AD"></div>
+    </div>
+    <div class="chiplabel">
+      <span>#2E2E30</span><span>#101929</span><span>#4F4F4F</span><span>#CFD2CF</span><span>#91918E</span><span>#AEB0AD</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Type</h2>
+    <div class="type-row"><div class="spec">Black 900</div><div class="t-title">THE LOOK</div></div>
+    <div class="type-row"><div class="spec">Bold 700</div><div class="t-body">Body, labels, UI captions</div></div>
+    <div class="type-row"><div class="spec">Mono 400</div><div class="t-mono">$ measured, not asked</div></div>
+    <div class="caption-note" style="margin-top:9px">
+      Inter Black for titles · Inter Bold for body and UI labels · JetBrains Mono for code and terminals.
+    </div>
+  </section>
+
+  <section>
+    <h2>Text style</h2>
+    <div class="sample">
+      <div class="headline">Flat off-white,<br>soft shadow,<br><span class="pill">one key word</span> <span class="italic-accent">tilted</span></div>
+      <div class="caption-note">Crisp headlines on dark frames, a soft shadow to lift them off busy b-roll, and a tilted accent pill or an italic accent word on the line that matters.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Captions</h2>
+    <div class="frame">
+      <div class="tag">TOP · 56 px @1080p</div>
+      <div class="cap">keep <em>this phrase</em> clean</div>
+      <div class="bar"><i></i></div>
+    </div>
+    <div class="caption-note" style="margin-top:8px">
+      Key-phrase callouts at the top, never a continuous subtitle track — so screens, waveforms and the progress bar stay clear.
+    </div>
+  </section>
+
+  <section>
+    <h2>Pace &amp; cut rhythm</h2>
+    <div class="numbers">
+      <div class="num"><b>1.4 s</b><span>between changes · refs 1.35 / 1.66 / 1.43</span></div>
+      <div class="num"><b>6.5</b><span>hard cuts a min · refs 7.8 / 6.5 / 1.2</span></div>
+      <div class="num"><b>4.78 s</b><span>median shot between cuts</span></div>
+      <div class="num"><b>4.5 s</b><span>max hold · 90% under 4.52 s</span></div>
+    </div>
+    <div class="strip">
+      <div class="seg" style="width:14%;background:#2E2E30"></div>
+      <div class="seg" style="width:15%;background:#123368"></div>
+      <div class="seg" style="width:14%;background:#101929"></div>
+      <div class="seg" style="width:15%;background:#4F4F4F"></div>
+      <div class="seg" style="width:14%;background:#123368"></div>
+      <div class="seg" style="width:14%;background:#2E2E30"></div>
+      <div class="seg" style="width:14%;background:#91918E"></div>
+    </div>
+    <div class="ticks"><span>0 s</span><span>≈1.4 s per beat</span><span>10 s</span></div>
+  </section>
+
+  <section>
+    <h2>Motion &amp; transitions</h2>
+    <div class="motion">
+      <div><span class="v">9%</span><span>of shots drift-zoom, about <b>1.06×</b> — most frames sit still</span></div>
+      <div><span class="v">0%</span><span>punch-in on cuts; the next shot is not a closer crop</span></div>
+      <div><span class="v">62 / 10</span><span>hard cuts vs soft dissolves across the references</span></div>
+    </div>
+    <div class="zoomviz">
+      <i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i>
+    </div>
+  </section>
+
+  <section>
+    <h2>Sound</h2>
+    <div class="sound">
+      <div><b>Music bed: yes</b> — quiet under the voice (−41.7, −46.3, −33.9 dBFS at the quietest 10%).</div>
+      <div><b>SFX on cuts: no</b> — 74 / 73 / 40% of cuts had a sharp sound, vs 66 / 63 / 62% at random moments. Nothing to sync to.</div>
+      <div class="wave">
+        <i style="height:9px"></i><i style="height:15px"></i><i style="height:7px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:6px"></i><i style="height:11px"></i><i style="height:16px"></i><i style="height:8px"></i><i style="height:13px"></i><i style="height:10px"></i><i style="height:14px"></i><i style="height:7px"></i><i style="height:12px"></i><i style="height:17px"></i><i style="height:9px"></i>
+      </div>
+      <div style="color:var(--dim); font-size:11px">Your <code style="font-family:'JetBrains Mono',monospace">sfx/</code> folder is empty — add <b>click</b>, <b>whoosh</b>, <b>pop</b>, <b>ding</b>, <b>typing</b> (optional: error, hit, boom, scratch) and I'll use them where a shot asks for one.</div>
+    </div>
+  </section>
+
+  <section class="full">
+    <h2>Rules this locks in</h2>
+    <div class="rules">
+      <div><b>Never:</b> their footage, logos, faces, channel names, intros or music. Only the measurements are copied.</div>
+      <div><b>Always:</b> off-white headline on near-black, accent <code style="font-family:'JetBrains Mono',monospace">#123368</code> for panels and highlights, captions top at 56 px.</div>
+      <div><b>Hold:</b> no shot runs longer than 4.5 s; aim for a change every ~1.4 s.</div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div>Applied by every edit: <code>brand/design.md</code> + <code>brand/design.json</code> are read by <code>build.py</code>, <code>captions.py</code> and <code>make_short.py</code>.</div>
+  <div style="text-align:right">Say a note → it becomes a dated rule in <code>design.md</code>.</div>
+</footer>
+
+</body>
+</html>
